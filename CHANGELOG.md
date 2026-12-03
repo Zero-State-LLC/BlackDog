@@ -8,6 +8,10 @@ See [docs/VERSIONING.md](docs/VERSIONING.md).
 
 ## [Unreleased]
 
+- Add `docs/HANDOFF.md` for incoming collaborators: current main state, in-flight PRs and issues to avoid, where the Slice 2 evidence bundle lives and suggested first issues. Add the two Slice 2 evidence generators that produced cited evidence under `scripts/slice2/`, with host paths replaced by environment variables. No gate, floor or approval changes.
+
+- Add `AGENTS.md` with the standing project rules, the shipping cycle and a standing grant for agents, plus `CLAUDE.md`, `FACTS.md` and `docs/handoff/NEXT.md` starting files. Docs only.
+
 - Localize spectral middle-band float32 discrepancies, reject section-order repairs, and bind two inferred helper notices to byte-identical licensed predecessors; fix checkpoint Markdown lint.
 
 - Record float32 ladder and bounded modular semantic diagnostics; complete five pinned notices while retaining unresolved rights, spectral, family and signed-readiness blockers.
