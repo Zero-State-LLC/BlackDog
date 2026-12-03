@@ -8,6 +8,10 @@ See [docs/VERSIONING.md](docs/VERSIONING.md).
 
 ## [Unreleased]
 
+- Add `docs/HANDOFF.md` for incoming collaborators: current main state, in-flight PRs and issues to avoid, where the Slice 2 evidence bundle lives and suggested first issues. Add the two Slice 2 evidence generators that produced cited evidence under `scripts/slice2/`, with host paths replaced by environment variables. No gate, floor or approval changes.
+
+- Add `AGENTS.md` with the standing project rules, the shipping cycle and a standing grant for agents, plus `CLAUDE.md`, `FACTS.md` and `docs/handoff/NEXT.md` starting files. Docs only.
+
 - Check spec 002 launch glue against NeMo AutoModel and NIM 2.1.4 sources (ADR-0008). AutoModel runs use `--key=value` overrides, a read-only recipe mount, `save_consolidated: final`, the mounted base model and method-matched exports. NIM launches add LoRA adapter mounts, profile selection and a ready check. Container pins choose among several RepoDigests, refuse local-only images and verify a run from host-side container inspect. Hardware acceptance on the cleared Spark is pending.
 
 - Add spec 002 receipt schemas (ContainerPinReceipt, NeMoTrainingAttempt, NIMDeploymentReceipt, ExternalCapacityReceipt, NIM verb responses), store-time parent rules, a static receipt-graph checker with upstream invalidation, container pin capture, and NeMo AutoModel and model-free NIM glue (ADR-0008). Grading stays with the faustwasm harness. Hardware acceptance on the cleared Spark is pending.
